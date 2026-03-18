@@ -1,0 +1,48 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --brand-color: #1bbc9b;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  font-family: "Roboto", sans-serif;
+  color: #111827;
+  background: #ffffff;
+}
+
+.page-content {
+  padding-top: 7.5rem;
+}
+
+@media (min-width: 1024px) {
+  .page-content {
+    padding-top: 8.5rem;
+  }
+}
+
+@keyframes move-x {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(24px);
+  }
+}
+
+.animate-move-x {
+  animation: move-x 4s ease-in-out infinite;
+}
