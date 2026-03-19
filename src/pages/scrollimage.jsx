@@ -11,9 +11,10 @@ export default function Scrollimage() {
                 src={left}
                 alt="left image"
                 className="
-              hidden lg:block
-              absolute left-10 top-[60%] -translate-y-1/2
-              w-[138px] h-[251px]
+              hidden md:block lg:block
+              absolute left-4 sm:left-10 top-[60%] -translate-y-1/2
+              w-[80px] sm:w-[120px] lg:w-[138px]
+              h-[160px] sm:h-[220px] lg:h-[251px]
               object-cover rounded-full
             "
             />
@@ -22,23 +23,24 @@ export default function Scrollimage() {
                 src={right}
                 alt="right image"
                 className="
-          hidden lg:block
-          absolute right-10 top-[25%] -translate-y-1/2
-          w-[138px] h-[251px]
+          hidden md:block lg:block
+          absolute right-4 sm:right-10 top-[25%] -translate-y-1/2
+          w-[80px] sm:w-[120px] lg:w-[138px]
+          h-[160px] sm:h-[220px] lg:h-[251px]
           object-cover rounded-full
         "
             />
 
-
-            <div className='  flex justify-center    ' >
+            <div className='flex justify-center' >
 
                 <img
                     src={searchleft}
                     alt="left image"
                     className="
-    hidden lg:block
-    absolute left-10 top-[50%] -translate-y-1/2
-    w-[100px] h-[100px]
+    hidden sm:block lg:block
+    absolute left-2 sm:left-10 top-[50%] -translate-y-1/2
+    w-[60px] sm:w-[80px] lg:w-[100px]
+    h-[60px] sm:h-[80px] lg:h-[100px]
     object-cover rounded-full
     shadow-lg
   "
@@ -47,16 +49,16 @@ export default function Scrollimage() {
                     src={searchright}
                     alt="right image"
                     className="
-    hidden lg:block
-    absolute right-10 top-[50%] -translate-y-1/2
-    w-[100px] h-[100px]
+    hidden sm:block lg:block
+    absolute right-2 sm:right-10 top-[50%] -translate-y-1/2
+    w-[60px] sm:w-[80px] lg:w-[100px]
+    h-[60px] sm:h-[80px] lg:h-[100px]
     object-cover rounded-full
     shadow-lg
   "
                 />
 
             </div>
-
 
         </>
     )
