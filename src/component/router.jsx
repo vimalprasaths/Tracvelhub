@@ -23,10 +23,7 @@ export default function Router() {
           <Route path="/tours" element={<Tours />} />
           <Route path="/tours/toursdetail" element={<Toursdetail />} />
           <Route path="/destination" element={<Destination />} />
-          <Route path="/destination/destinationdetail:New york" element={<Destinationdetail />} />
-          <Route path="/destination/destinationdetail:London" element={<Destinationdetail />} />
-          <Route path="/destination/destinationdetail:San Fancsico" element={<Destinationdetail />} />
-          <Route path="/destination/destinationdetail:Paris" element={<Destinationdetail />} />
+          <Route path="/destination/destinationdetail/:city" element={<Destinationdetail />} />
           <Route path="/news" element={<News />} />
           <Route path="/contact" element={<Contact />} />
         </Routes>
